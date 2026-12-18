@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.expo/
+server/taskly.sqlite
+server/taskly.sqlite-shm
+server/taskly.sqlite-wal
+.env
+.env.*
+!.env.example
+
+# Local database backups
+backups/

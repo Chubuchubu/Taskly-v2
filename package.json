@@ -1,0 +1,45 @@
+{
+  "name": "taskly-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0 <25"
+  },
+  "type": "module",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "api": "node --watch server/index.js",
+    "start:api": "node server/index.js",
+    "dev": "concurrently -k \"npm:api\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "concurrently -k \"npm:api\" \"expo start\"",
+    "android": "concurrently -k \"npm:api\" \"expo start --android\"",
+    "android:apk": "npx eas-cli build --profile preview --platform android",
+    "android:store": "npx eas-cli build --profile production --platform android",
+    "ios": "concurrently -k \"npm:api\" \"expo start --ios\"",
+    "web": "concurrently -k \"npm:api\" \"expo start --web\""
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "cors": "^2.8.6",
+    "expo": "^58.1.4",
+    "expo-constants": "~58.0.16",
+    "expo-device": "~58.0.5",
+    "expo-image-picker": "~58.0.10",
+    "expo-location": "~58.0.24",
+    "expo-notifications": "~58.1.12",
+    "expo-secure-store": "~58.0.4",
+    "express": "^5.3.0",
+    "lucide-react": "^0.468.0",
+    "react": "latest",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-maps": "1.29.11",
+    "react-native-web": "^0.21.4",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
